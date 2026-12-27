@@ -1,16 +1,21 @@
-# React + Vite
+# NextGen AI Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A landing page for Armory, a fictional AI automation product, built for a frontend competition.
 
-Currently, two official plugins are available:
+The product, customer stories and figures on the page are made up for the exercise. The companies named are not customers.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## What's in it
 
-## React Compiler
+- Animated hero that reacts to the pointer
+- Feature grid with small interactive simulations, which becomes an accordion on phones and keeps your place
+- Pricing in USD, EUR and INR, monthly or yearly, calculated from one pricing table
+- Tabs, case studies and FAQ
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Built with React, Vite and plain CSS, with no UI or animation library. Most of the page is in `src/App.jsx` and `src/App.css`.
 
-## Expanding the Oxlint configuration
+## Run it
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```sh
+npm install
+npm run dev
+```
